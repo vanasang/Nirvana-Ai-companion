@@ -1,0 +1,6 @@
+{
+  "name": "Nirvana LAN Companion",
+  "description": "Connect to a Nirvana or KoboldCpp PC over LAN for remote AI chat and image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
